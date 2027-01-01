@@ -1,0 +1,23 @@
+# 1. Everything is held by default
+* @bobo305
+# 2. Free areas: no owner
+/public/
+/sources/
+/tools/
+/portfolio/
+/WORKFLOW.md
+/README.md
+/CHANGELOG.md
+# 3. Held again inside the free areas
+/public/* @bobo305
+/public/crm/ @bobo305
+/public/_studio/ @bobo305
+/public/_studio/sites.json
+/public/_shared/*.js @bobo305
+/portfolio/guard.mjs @bobo305
+/public/sold-site/ @bobo305
+# 4. AI instruction files in any folder
+CLAUDE.md @bobo305
+AGENTS.md @bobo305
+GEMINI.md @bobo305
+.claude/ @bobo305

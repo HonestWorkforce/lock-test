@@ -1,0 +1,17 @@
+name: Checks
+on: pull_request
+permissions: { contents: read }
+jobs:
+  check:
+    name: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with: { persist-credentials: false }
+      - run: '! grep -rn BROKEN public crm'
+  sometimes:
+    name: sometimes
+    if: false
+    runs-on: ubuntu-latest
+    steps: [{ run: "true" }]
